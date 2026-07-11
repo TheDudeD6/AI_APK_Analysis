@@ -36,7 +36,7 @@ def call_gemini_text(prompt, max_retries=5):
         api_key = next(key_cycle)
         API_URL = (
             f"https://generativelanguage.googleapis.com/"
-            f"v1beta/models/gemini-2.0-flash:generateContent?key={api_key}"
+            f"v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
         )
 
         try:
